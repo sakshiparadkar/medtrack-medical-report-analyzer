@@ -10,7 +10,7 @@ Instead of manually going through multiple reports and comparing values, MedTrac
 
 ## 🌐 Live Demo
 
-🚀 **Try MedTrack:**  
+🚀 **Try MedTrack:**  https://medtrack-a3hl.onrender.com/
 
 
 ---
@@ -80,10 +80,6 @@ Key capabilities:
 - Extracts text from image-based documents.
 - Supports OCR-based extraction alongside traditional PDF text extraction.
 - Converts extracted information into structured data for further analysis.
-
-### OCR Implementation Screenshot
-
-![MedTrack OCR Implementation](imgs/ocr.png)
 
 ---
 
