@@ -10,8 +10,8 @@ Instead of manually going through multiple reports and comparing values, MedTrac
 
 ## 🌐 Live Demo
 
-🚀 **Try MedTrack:**
-https://medtrack-a3hl.onrender.com/
+🚀 **Try MedTrack:**  
+
 
 ---
 
@@ -21,12 +21,12 @@ Laboratory reports contain a large amount of medical information, often presente
 
 For a user, it can be difficult to:
 
-* Understand what each value represents
-* Identify abnormal test results
-* Keep track of previous reports
-* Compare current and past results
-* Recognize changes and trends over time
-* Maintain multiple medical reports in an organized manner
+- Understand what each value represents
+- Identify abnormal test results
+- Keep track of previous reports
+- Compare current and past results
+- Recognize changes and trends over time
+- Maintain multiple medical reports in an organized manner
 
 MedTrack aims to make this process **simpler, faster, and more organized**.
 
@@ -38,16 +38,17 @@ MedTrack converts laboratory reports into structured health data and presents th
 
 The application allows users to:
 
-📄 Upload laboratory reports
-🔍 Automatically extract test information
-📊 Analyze test values against reference ranges
-⚠️ Identify abnormal test results
-📅 Maintain a health timeline
-📈 Visualize test trends
-🔄 Compare multiple reports
-💡 Generate health insights
-🎯 Track health-related goals
-📑 Generate downloadable PDF summaries
+- 📄 Upload laboratory reports
+- 🔍 Automatically extract test information
+- 📷 Extract text from scanned reports using OCR
+- 📊 Analyze test values against reference ranges
+- ⚠️ Identify abnormal test results
+- 📅 Maintain a health timeline
+- 📈 Visualize test trends
+- 🔄 Compare multiple reports
+- 💡 Generate health insights
+- 🎯 Track health-related goals
+- 📑 Generate downloadable PDF summaries
 
 ---
 
@@ -59,17 +60,34 @@ Users can upload their laboratory reports in PDF format.
 
 MedTrack processes the report and extracts relevant information such as:
 
-* Test name
-* Test value
-* Unit
-* Reference range
-* Report date
+- Test name
+- Test value
+- Unit
+- Reference range
+- Report date
 
 This reduces the need for manual data entry.
 
 ---
 
-## 📊 2. Extracted Test Values
+## 🔍 2. OCR-Based Medical Report Extraction
+
+MedTrack integrates **Tesseract OCR (Optical Character Recognition)** to extract text from scanned and image-based medical reports.
+
+Key capabilities:
+
+- Reads scanned PDF reports.
+- Extracts text from image-based documents.
+- Supports OCR-based extraction alongside traditional PDF text extraction.
+- Converts extracted information into structured data for further analysis.
+
+### OCR Implementation Screenshot
+
+![MedTrack OCR Implementation](imgs/ocr.png)
+
+---
+
+## 📊 3. Extracted Test Values
 
 Extracted laboratory values are displayed in a structured format, making large and complex reports easier to understand.
 
@@ -77,7 +95,7 @@ Each test can be viewed along with its corresponding value, unit, and reference 
 
 ---
 
-## ⚠️ 3. Abnormal Test Detection
+## ⚠️ 4. Abnormal Test Detection
 
 MedTrack compares extracted test values with their reference ranges.
 
@@ -85,15 +103,15 @@ Results are categorized to help users quickly identify tests that may require at
 
 The system helps highlight:
 
-* Normal results
-* Abnormal results
-* Results requiring further review
+- Normal results
+- Abnormal results
+- Results requiring further review
 
 > The classification is informational and should not be considered a medical diagnosis.
 
 ---
 
-## 📅 4. Health Timeline
+## 📅 5. Health Timeline
 
 All uploaded reports are organized chronologically.
 
@@ -101,22 +119,22 @@ The timeline allows users to view their historical reports and understand how th
 
 ---
 
-## 📈 5. Interactive Health Trends
+## 📈 6. Interactive Health Trends
 
 MedTrack visualizes laboratory values using interactive charts.
 
 Users can track changes in selected parameters across multiple reports and identify:
 
-* Increasing trends
-* Decreasing trends
-* Stable values
-* Repeated abnormal results
+- Increasing trends
+- Decreasing trends
+- Stable values
+- Repeated abnormal results
 
-This makes historical data much easier to interpret than reading separate reports.
+This makes historical data much easier to understand than reading separate reports.
 
 ---
 
-## 💡 6. Health Insights
+## 💡 7. Health Insights
 
 The application provides simplified insights based on the user's available report data.
 
@@ -124,20 +142,20 @@ Instead of presenting only raw numbers, MedTrack summarizes important patterns a
 
 ---
 
-## 🔄 7. Report Comparison
+## 🔄 8. Report Comparison
 
 Users can compare different laboratory reports to identify changes between two time periods.
 
 This helps users understand whether particular test values have:
 
-* Improved
-* Increased
-* Decreased
-* Remained relatively stable
+- Improved
+- Increased
+- Decreased
+- Remained relatively stable
 
 ---
 
-## 📑 8. PDF Report Generation
+## 📑 9. PDF Report Generation
 
 MedTrack allows users to generate a structured PDF summary of their health report data.
 
@@ -148,68 +166,78 @@ This provides a convenient way to save or share an organized summary of the anal
 # 🔄 How MedTrack Works
 
 ```text
-        ┌──────────────────────┐
-        │    User Uploads      │
-        │    Lab Report PDF    │
-        └──────────┬───────────┘
-                   │
-                   ▼
-        ┌──────────────────────┐
-        │    PDF Processing    │
-        │   & Text Extraction  │
-        └──────────┬───────────┘
-                   │
-                   ▼
-        ┌──────────────────────┐
-        │  Test Identification │
-        │  & Value Extraction  │
-        └──────────┬───────────┘
-                   │
-                   ▼
-        ┌──────────────────────┐
-        │ Reference Range &    │
-        │ Result Classification│
-        └──────────┬───────────┘
-                   │
-                   ▼
-        ┌──────────────────────┐
-        │   Database Storage   │
-        └──────────┬───────────┘
-                   │
-                   ▼
-       ┌────────────────────────┐
-       │ Dashboard & Analytics  │
-       ├────────────────────────┤
-       │ • Abnormal Tests       │
-       │ • Timeline              │
-       │ • Trends                │
-       │ • Comparisons           │
-       │ • Health Insights       │
-       │ • PDF Summary           │
-       └────────────────────────┘
+         ┌──────────────────────┐
+         │    User Uploads      │
+         │    Lab Report PDF    │
+         └──────────┬───────────┘
+                    │
+                    ▼
+         ┌──────────────────────┐
+         │    PDF Processing    │
+         │   & Text Extraction  │
+         └──────────┬───────────┘
+                    │
+             ┌──────┴──────┐
+             ▼             ▼
+      Digital PDF     Scanned PDF /
+      pdfplumber       Image Input
+                           │
+                           ▼
+                      Tesseract OCR
+             └──────┬──────┘
+                    │
+                    ▼
+         ┌──────────────────────┐
+         │  Test Identification │
+         │  & Value Extraction  │
+         └──────────┬───────────┘
+                    │
+                    ▼
+         ┌──────────────────────┐
+         │ Reference Range &    │
+         │ Result Classification│
+         └──────────┬───────────┘
+                    │
+                    ▼
+         ┌──────────────────────┐
+         │   Database Storage   │
+         └──────────┬───────────┘
+                    │
+                    ▼
+        ┌────────────────────────┐
+        │  Dashboard & Analytics │
+        ├────────────────────────┤
+        │ • Abnormal Tests       │
+        │ • Timeline             │
+        │ • Trends               │
+        │ • Comparisons          │
+        │ • Health Insights      │
+        │ • PDF Summary          │
+        └────────────────────────┘
 ```
 
 ---
 
 # 🛠️ Technology Stack
 
-| Technology              | Purpose                         |
-| ----------------------- | ------------------------------- |
-| **Python**              | Core programming language       |
-| **Flask**               | Web application framework       |
-| **Jinja2**              | Server-side templating          |
-| **HTML / CSS**          | Frontend structure and styling  |
-| **Bootstrap**           | Responsive UI components        |
-| **JavaScript**          | Client-side interactions        |
-| **SQLite**              | Database                        |
-| **SQLAlchemy**          | Database ORM                    |
-| **Flask-Login**         | User authentication             |
-| **pdfplumber**          | PDF text extraction             |
-| **Regular Expressions** | Test/value pattern detection    |
-| **Plotly**              | Interactive data visualization  |
-| **ReportLab**           | PDF report generation           |
-| **Anthropic API**       | AI-powered application features |
-| **Render**              | Cloud deployment                |
+| Technology | Purpose |
+|---|---|
+| **Python** | Core programming language |
+| **Flask** | Web application framework |
+| **Jinja2** | Server-side templating |
+| **HTML / CSS** | Frontend structure and styling |
+| **Bootstrap** | Responsive UI components |
+| **JavaScript** | Client-side interactions |
+| **SQLite** | Database |
+| **SQLAlchemy** | Database ORM |
+| **Flask-Login** | User authentication |
+| **pdfplumber** | PDF text extraction |
+| **Tesseract OCR** | Scanned and image-based text extraction |
+| **Regular Expressions** | Test/value pattern detection |
+| **Plotly** | Interactive data visualization |
+| **ReportLab** | PDF report generation |
+| **Anthropic API** | AI-powered application features |
+| **Render** | Cloud deployment |
 
 ---
 
@@ -219,44 +247,47 @@ This provides a convenient way to save or share an organized summary of the anal
                     USER
                       │
                       ▼
-             ┌─────────────────┐
-             │  Flask Web App  │
-             └────────┬────────┘
-                      │
-          ┌───────────┼───────────┐
-          ▼           ▼           ▼
-       Upload      Dashboard   Authentication
-          │
-          ▼
-   ┌───────────────┐
-   │ PDF Processing │
-   │  pdfplumber   │
-   │     Regex     │
-   └───────┬───────┘
+              ┌─────────────────┐
+              │  Flask Web App  │
+              └────────┬────────┘
+                       │
+           ┌───────────┼───────────┐
+           ▼           ▼           ▼
+        Upload      Dashboard   Authentication
            │
            ▼
-   ┌────────────────┐
-   │ Structured Data│
-   └───────┬────────┘
-           │
-           ▼
-   ┌────────────────┐
-   │ SQLite Database│
-   └───────┬────────┘
-           │
-           ▼
- ┌───────────────────────┐
- │ Analytics & Insights  │
- ├───────────────────────┤
- │ Trends                │
- │ Timeline              │
- │ Comparisons           │
- │ Abnormal Detection    │
- │ Health Insights       │
- └───────────┬───────────┘
-             │
-             ▼
-       User Dashboard
+     ┌─────────────────┐
+     │ PDF Processing  │
+     │   pdfplumber    │
+     │                 │
+     │   Tesseract OCR │
+     │                 │
+     │     Regex       │
+     └────────┬────────┘
+              │
+              ▼
+     ┌────────────────┐
+     │ Structured Data│
+     └────────┬───────┘
+              │
+              ▼
+     ┌────────────────┐
+     │ SQLite Database│
+     └────────┬───────┘
+              │
+              ▼
+  ┌───────────────────────┐
+  │ Analytics & Insights  │
+  ├───────────────────────┤
+  │ Trends                │
+  │ Timeline              │
+  │ Comparisons           │
+  │ Abnormal Detection    │
+  │ Health Insights       │
+  └───────────┬───────────┘
+              │
+              ▼
+        User Dashboard
 ```
 
 ---
@@ -333,18 +364,7 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-## 4. Configure Environment Variables
-
-Create a `.env` file and add the required environment variables.
-
-```env
-SECRET_KEY=your_secret_key
-ANTHROPIC_API_KEY=your_api_key
-```
-
-**Never commit API keys or other secrets to GitHub.**
-
-## 5. Run the Application
+## 4. Run the Application
 
 ```bash
 python app.py
@@ -355,6 +375,8 @@ Open:
 ```text
 http://127.0.0.1:5000/
 ```
+
+**Note:** Tesseract OCR must be installed separately on your system for OCR-based report extraction.
 
 ---
 
@@ -369,6 +391,9 @@ The user uploads a laboratory report in PDF format.
 ### 2. Text Extraction
 
 The application extracts readable text from the uploaded document using PDF processing tools.
+
+- Digital PDFs are processed using pdfplumber.
+- Scanned PDFs and image-based reports are processed using Tesseract OCR.
 
 ### 3. Test Detection
 
@@ -474,17 +499,24 @@ Users can generate a structured PDF summary containing important report informat
 
 ---
 
+## 🔍 OCR Implementation
+
+![MedTrack OCR](imgs/ocr.png)
+
+MedTrack uses Tesseract OCR to extract text from scanned and image-based medical reports.
+
+---
+
 # 🔐 Security & Privacy
 
 MedTrack uses account-based authentication to associate uploaded reports and health information with individual users.
 
 The application follows practices such as:
 
-* Password authentication
-* Session-based access control
-* User-specific report access
-* Secure file handling
-* Environment variables for sensitive credentials
+- Password authentication
+- Session-based access control
+- User-specific report access
+- Secure file handling
 
 However, this project is primarily developed for **academic and demonstration purposes** and should not be considered a production-grade electronic medical records system.
 
@@ -492,12 +524,13 @@ However, this project is primarily developed for **academic and demonstration pu
 
 # ⚠️ Limitations
 
-* The current system works best with **digital/text-based PDF laboratory reports**.
-* Different laboratories may use different report formats and reference ranges.
-* Some reports may contain layouts that are difficult to parse automatically.
-* Automated classification should not be treated as a medical diagnosis.
-* AI-generated or automated insights may require verification.
-* Medical decisions should always be made by a qualified healthcare professional.
+- OCR accuracy depends on image quality and document formatting.
+- Different laboratories may use different report formats and reference ranges.
+- Some reports may contain layouts that are difficult to parse automatically.
+- Handwritten reports may not be accurately recognized.
+- Automated classification should not be treated as a medical diagnosis.
+- AI-generated or automated insights may require verification.
+- Medical decisions should always be made by a qualified healthcare professional.
 
 ---
 
@@ -505,24 +538,24 @@ However, this project is primarily developed for **academic and demonstration pu
 
 MedTrack can be further enhanced with:
 
-* 📱 Dedicated Android/iOS application
-* 🧠 More advanced AI-assisted report explanations
-* 🔔 Personalized health alerts
-* 💊 Medication tracking
-* 📅 Doctor appointment management
-* 🏥 Healthcare provider integration
-* 🌐 Multi-language support
-* 📊 Advanced predictive analytics
-* ☁️ Secure cloud-based medical document storage
-* 🔐 Enhanced encryption and healthcare-grade security
+- 📱 Dedicated Android/iOS application
+- 🧠 More advanced AI-assisted report explanations
+- 🔔 Personalized health alerts
+- 💊 Medication tracking
+- 📅 Doctor appointment management
+- 🏥 Healthcare provider integration
+- 🌐 Multi-language support
+- 📊 Advanced predictive analytics
+- ☁️ Secure cloud-based medical document storage
+- 🔐 Enhanced encryption and healthcare-grade security
 
 ---
 
 # 🎓 Project Objective
 
-The primary objective of MedTrack is to create a simple and accessible platform that transforms complex laboratory reports into **structured, trackable, and understandable health information**.
+The primary objective of MedTrack is to create a simple and accessible platform that transforms complex medical laboratory reports into **structured, trackable, and understandable health information**.
 
-The project combines **web development, database management, PDF processing, data visualization, and AI-assisted features** into one integrated healthcare application.
+The project combines **web development, database management, PDF processing, OCR technology, data visualization, and AI-assisted features** into one integrated healthcare application.
 
 ---
 
