@@ -497,7 +497,7 @@ Users can generate a structured PDF summary containing important report informat
 
 ## 🔍 OCR Implementation
 
-![MedTrack OCR](imgs/ocr.png)
+![MedTrack OCR](imgs/OCR.png)
 
 MedTrack uses Tesseract OCR to extract text from scanned and image-based medical reports.
 
