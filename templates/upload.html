@@ -5,7 +5,7 @@
 <div class="mt-page-head" style="justify-content:center; text-align:center;">
   <div>
     <h1>Upload a lab report</h1>
-    <p>PDF only, for now — digital text-based reports extract most accurately.</p>
+    <p>Upload a PDF, JPG or PNG. Digital PDFs extract most accurately.</p>
   </div>
 </div>
 
@@ -20,7 +20,7 @@
       <span style="flex-shrink:0; width:28px; height:28px; border-radius:50%; background:var(--brand, #1F6F63); color:#fff; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:0.85rem;">1</span>
       <div>
         <p style="margin:0; font-weight:600;">Upload your report</p>
-        <p style="margin:2px 0 0; color:var(--ink-soft); font-size:0.88rem;">Pick the report date and drop your lab report PDF below.</p>
+        <p style="margin:2px 0 0; color:var(--ink-soft); font-size:0.88rem;">Pick the report date and drop your lab report PDF or photo below.</p>
       </div>
     </div>
     <div style="display:flex; gap:12px; align-items:flex-start;">
@@ -116,10 +116,10 @@
       <div class="mt-icon-circle">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 16V4M12 4l-5 5M12 4l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 16v3a1 1 0 001 1h14a1 1 0 001-1v-3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
       </div>
-      <p style="margin:0; font-weight:600;">Drag &amp; drop your PDF here</p>
+      <p style="margin:0; font-weight:600;">Drag &amp; drop your PDF or photo here</p>
       <p style="margin:4px 0 0; color:var(--ink-soft); font-size:0.88rem;">or click to browse</p>
       <div id="file-chip-holder"></div>
-      <input type="file" id="report_file" name="report_file" accept="application/pdf" style="display:none;" required>
+      <input type="file" id="report_file" name="report_file" accept=".pdf,.jpg,.jpeg,.png" style="display:none;" required>
     </div>
 
     <button type="submit" class="mt-btn mt-btn-primary mt-btn-block mt-btn-lg" style="margin-top:22px;" id="submit-btn">

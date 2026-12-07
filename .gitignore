@@ -1,0 +1,8 @@
+.venv*/
+__pycache__/
+instance/
+.env
+test*.png
+test*.jpg
+
+sample_reports/Cshot/
